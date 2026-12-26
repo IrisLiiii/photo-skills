@@ -1,0 +1,4 @@
+interface:
+  display_name: "记忆的针脚 · Stitched Memories"
+  short_description: "让一根红线穿过一年的风景，制作有留白的摄影拼贴、连续竖图和月历"
+  default_prompt: "用 $stitched-memories 把这些照片做成「记忆的针脚」年度风景图集，按我指定的顺序串联，保留原来的构图和记忆细节。"

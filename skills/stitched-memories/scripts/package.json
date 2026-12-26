@@ -1,0 +1,7 @@
+{
+  "name": "stitched-memories-stitch",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=22.12" },
+  "dependencies": { "sharp": "0.35.6" }
+}
